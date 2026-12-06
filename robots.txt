@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xzgio.github.io/doodle-basketball/sitemap.xml
